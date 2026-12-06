@@ -1,0 +1,3 @@
+cryptography>=42
+PyJWT>=2.4      # validação da assinatura RS256 do ID Token (as demais checagens estão em common/oidc.py)
+pytest>=7       # apenas para rodar os testes (pytest -q)
