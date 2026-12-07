@@ -1,7 +1,6 @@
 # TP4 — Mensageria Segura com TLS 1.3 e Login Google (OAuth 2.0 / OIDC)
 
 Disciplina: Segurança da Informação — UFC Campus Quixadá
-Autor: [@MaykonWendel](https://github.com/MaykonWendel)
 
 Extensão do TP3 (mensageria E2E multicliente com ECDHE + RSA-PSS + HKDF + AES-128-GCM). O protocolo E2E **não muda**.
 O TP4 acrescenta duas camadas por fora dele: **TLS 1.3** no transporte e **autenticação de usuários via Google (OIDC)**.
